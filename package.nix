@@ -49,24 +49,24 @@
 }:
 
 let
-  version = "2.14.3";
+  version = "2.14.4";
 
   sources = {
     x86_64-linux = {
       url = "https://github.com/nekename/OpenDeck/releases/download/v${version}/opendeck_${version}_amd64.deb";
-      sha256 = "0z4da8db5iv32zx7476hyqddrs398rb0qljp20sxgkir9m13cq23";
+      sha256 = "08h3w9bvskpgdn71hlvf7vnc1njzb3ara6ip0k7hcv3d0by489yl";
     };
     aarch64-linux = {
       url = "https://github.com/nekename/OpenDeck/releases/download/v${version}/opendeck_${version}_arm64.deb";
-      sha256 = "0ww4bfqyly9x4x5pra64si2kimy64182brdzz0cshhrr33l2b4ir";
+      sha256 = "1z4w5hag4r87zlsmn8jzigwmxvgjfrc1gh9hddfbh27ms16941ma";
     };
     x86_64-darwin = {
       url = "https://github.com/nekename/OpenDeck/releases/download/v${version}/OpenDeck_x64.app.tar.gz";
-      sha256 = "1bhqaf0918bgpr79a2xx1ksx2rlxlf4sw44zi6sj7bj2v2skapw2";
+      sha256 = "1v99w4jrbpar1rqz73xj6bwia5k0za9p8vxj7i57xryfciz947si";
     };
     aarch64-darwin = {
       url = "https://github.com/nekename/OpenDeck/releases/download/v${version}/OpenDeck_aarch64.app.tar.gz";
-      sha256 = "17lpknxw0dm1782if3cal6n976h1aq083amf7bvkqii4y7ri9nng";
+      sha256 = "1y0vqsapx390rsi5v1f0dk3jw63psdzia34cfjc0k3cli0fn5jw1";
     };
   };
 
